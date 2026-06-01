@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+
+# Git
+.git/
+.gitignore
+
+videos/
+runs/
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+
+# Generated outputs
+events.jsonl
+output/
+results/
+
+# OS files
+.DS_Store

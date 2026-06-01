@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+store.db
+events/events.jsonl
+
+venv
+.pytest_cache
+*.mp4
+
+runs/
+

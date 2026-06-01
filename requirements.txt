@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+pytest
+structlog
+python-multipart
+pandas
+numpy
+opencv-python-headless
+requests
